@@ -32,17 +32,15 @@
 
     header {
       display: grid;
-      grid-template-columns: 220px 1fr;
+      grid-template-columns: 180px 1fr;
       gap: 32px;
       align-items: start;
       margin-bottom: 36px;
     }
 
     .headshot {
-      width: 220px;
-      height: 220px;
-      object-fit: cover;
-      object-position: 50% 0%;
+      width: 180px;
+      height: auto;
       border-radius: 6px;
       border: 1px solid var(--border);
       background: #f3f4f6;
@@ -121,8 +119,7 @@
         grid-template-columns: 1fr;
       }
       .headshot {
-        width: 180px;
-        height: 180px;
+        width: 144px;
       }
     }
 
@@ -132,7 +129,7 @@
   <main class="container">
     <!-- Profile and contact links -->
     <header>
-      <img class="headshot" src="files/headshot.jpg" alt="Portrait of Shangyuan Peter Yang" />
+      <img class="headshot" width="1536" height="2048" src="files/headshot.jpg" alt="Portrait of Shangyuan Peter Yang" />
       <div>
         <h1>Shangyuan (Peter) Yang</h1>
         <div class="subtitle">Ph.D. student in Computer Sciences, University of Wisconsin–Madison</div>
